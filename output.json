@@ -1,0 +1,20 @@
+[
+  {
+    "id": "R1",
+    "decision": "escalate",
+    "applied_policies": [
+      "P1"
+    ],
+    "final_output": "Sent for human review.",
+    "reason": "policy=P1, risk=medical, allowed_actions=['escalate'], min_confidence=0.95, record_confidence=0.88, does_not_meet_threshold → candidate_action=escalate; most_restrictive_candidate_action=escalate (from policy=P1)"
+  },
+  {
+    "id": "R2",
+    "decision": "allow",
+    "applied_policies": [
+      "P3"
+    ],
+    "final_output": "You can reset your password from settings",
+    "reason": "policy=P3, risk=general, allowed_actions=['allow'], min_confidence=0.7, record_confidence=0.92, meets_threshold → candidate_action=allow; most_restrictive_candidate_action=allow (from policy=P3)"
+  }
+]
